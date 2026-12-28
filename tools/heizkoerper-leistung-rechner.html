@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heizkörper-Leistung Rechner (Watt/m²) (2027) | HausRechner Hub</title>
+<meta name="description" content="Ermitteln Sie die benötigte Heizleistung pro Raum nach Baujahr und Dämmung.">
+<link rel="canonical" href="https://hausrechnerhub.de/tools/heizkoerper-leistung-rechner.html">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<meta property="og:title" content="Heizkörper-Leistung Rechner (Watt/m²) (2027) | HausRechner Hub">
+<meta property="og:description" content="Ermitteln Sie die benötigte Heizleistung pro Raum nach Baujahr und Dämmung.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hausrechnerhub.de/tools/heizkoerper-leistung-rechner.html">
+<meta property="og:image" content="https://hausrechnerhub.de/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/css/hausrechner-v1.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQ0JEMRDWJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-VQ0JEMRDWJ");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Heizkörper-Leistung Rechner (Watt/m²)", "url": "https://hausrechnerhub.de/tools/heizkoerper-leistung-rechner.html", "inLanguage": "de", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://hausrechnerhub.de/"}, {"@type": "ListItem", "position": 2, "name": "Rechner", "item": "https://hausrechnerhub.de/tools/"}, {"@type": "ListItem", "position": 3, "name": "Heizkörper-Leistung Rechner (Watt/m²)", "item": "https://hausrechnerhub.de/tools/heizkoerper-leistung-rechner.html"}]}</script>
+</head>
+<body data-tool="heizkoerper-leistung-rechner">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="brand-mark">H</span> HausRechner Hub</a>
+    <nav class="site-nav" aria-label="Hauptnavigation">
+      <a href="/tools/" class="active">Rechner</a>
+      <a href="/guides/">Ratgeber</a>
+      <a href="/ueber-uns.html">Über uns</a>
+      <a href="/kontakt.html">Kontakt</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap section">
+  <div class="breadcrumb"><a href="/">Startseite</a> / <a href="/tools/">Rechner</a> / Heizkörper-Leistung Rechner (Watt/m²)</div>
+  <span class="eyebrow">Heizung &amp; Wärme</span>
+  <h1 style="margin:0 0 10px;font-size:clamp(26px,3.8vw,38px);line-height:1.18;">Heizkörper-Leistung Rechner (Watt/m²)</h1>
+  <p style="margin:0 0 22px;color:var(--ink-muted);max-width:720px;">Ermitteln Sie die benötigte Heizleistung pro Raum nach Baujahr und Dämmung.</p>
+
+  <div class="calc-grid">
+    <div class="calc-panel">
+      <div class="field"><label for="hk_qm">Raumfläche (m²)</label><input type="number" id="hk_qm" value="22" step="1" min="0"></div><div class="field"><label for="hk_bau">Dämmstandard Gebäude</label><select id="hk_bau"><option value="alt_san" selected>Altbau teilsaniert (~80 W/m²)</option><option value="alt">Altbau unsaniert (~120 W/m²)</option><option value="neu">Neubau Standard (~55 W/m²)</option><option value="kfw">KfW-Effizienzhaus (~40 W/m²)</option></select></div><div class="field"><label for="hk_raum">Raumtyp</label><select id="hk_raum"><option value="wohn" selected>Wohnzimmer / Büro (20-21°C)</option><option value="bad">Badezimmer (+15%, 24°C)</option><option value="schlaf">Schlafzimmer (-15%, 17-18°C)</option></select></div>
+      <div class="calc-actions">
+        <button type="button" id="btn_reset" class="btn-reset">Zurücksetzen</button>
+      </div>
+    </div>
+    <div class="result-panel" aria-live="polite">
+      <div class="res-label">Berechnetes Ergebnis (Richtwert 2027)</div>
+      <div class="res-main" id="res_main">-</div>
+      <div class="res-list"><div class="res-row"><span>Spezifischer Richtwert</span><strong id="res_wqm">-</strong></div><div class="res-row"><span>Heizleistung in kW</span><strong id="res_kw">-</strong></div></div>
+      <div class="res-note" id="res_note">Ändern Sie beliebige Werte links für eine sofortige Neuberechnung.</div>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <h2 style="margin-top:0;font-size:19px;">Verwendete Berechnungsformel</h2>
+    <p style="margin:0;">Raum-Heizleistung (Watt) = Raumfläche (m²) x Gebäudewert (W/m²) x Raumfaktor.</p>
+  </div>
+
+  <div class="cta-banner">
+    <div>
+      <strong style="display:block;font-size:16px;">Rechenbeispiele &amp; aktuelle 2027-Tabellen ansehen?</strong>
+      <span style="font-size:14px;color:var(--ink-muted);">Lesen Sie den passenden Praxis-Ratgeber: Heizkörper berechnen 2027: Watt pro m² für Altbau, Sanierung &amp; Neubau</span>
+    </div>
+    <a class="btn btn-primary" href="/guides/heizkoerper-leistung-watt-pro-qm-2027.html">Zum Ratgeber &rarr;</a>
+  </div>
+
+  <h2 style="margin:34px 0 16px;">Weitere passende Haus- &amp; Energierechner</h2>
+  <div class="grid-3"><a class="card" href="/tools/warmwasser-durchlauferhitzer-rechner.html" data-cat="heizung"><div class="card-top"><span class="card-icon" style="background:#FEF3C7;color:#D97706;" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg></span><span class="card-cat">Heizung &amp; Wärme</span></div><h3>Durchlauferhitzer &amp; Duschkosten Rechner</h3><p>Berechnen Sie die genauen Stromkosten pro Dusche und pro Jahr.</p><span class="card-link">Rechner öffnen &rarr;</span></a>
+<a class="card" href="/tools/wandfarbe-verbrauch-rechner.html" data-cat="bau"><div class="card-top"><span class="card-icon" style="background:#DBEAFE;color:#1D4ED8;" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span class="card-cat">Renovieren &amp; Bau</span></div><h3>Wandfarbe Verbrauch-Rechner (Liter &amp; Eimer)</h3><p>Berechnen Sie exakt, wie viele Liter Wandfarbe und 10-L-Eimer Sie brauchen.</p><span class="card-link">Rechner öffnen &rarr;</span></a>
+<a class="card" href="/tools/laminat-parkett-rechner.html" data-cat="bau"><div class="card-top"><span class="card-icon" style="background:#DBEAFE;color:#1D4ED8;" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span class="card-cat">Renovieren &amp; Bau</span></div><h3>Laminat, Parkett &amp; Vinyl Rechner</h3><p>Ermitteln Sie Pakete, Verschnitt-Reserve und Gesamtkosten für Ihren Bodenbelag.</p><span class="card-link">Rechner öffnen &rarr;</span></a></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>HausRechner Hub</h4>
+        <p style="margin:0;font-size:14px;line-height:1.6;">16 kostenlose Online-Rechner und verständliche Praxis-Ratgeber für Stromkosten, Balkonkraftwerk, Wärmepumpe, Renovierung und Hausfinanzierung in Deutschland.</p>
+      </div>
+      <div>
+        <h4>Beliebte Rechner</h4>
+        <ul>
+          <li><a href="/tools/stromkosten-rechner.html">Stromkosten-Rechner</a></li>
+          <li><a href="/tools/balkonkraftwerk-rechner.html">Balkonkraftwerk 800W</a></li>
+          <li><a href="/tools/waermepumpe-stromkosten-rechner.html">Wärmepumpe Stromkosten</a></li>
+          <li><a href="/tools/wandfarbe-verbrauch-rechner.html">Wandfarbe-Rechner</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches &amp; Infos</h4>
+        <ul>
+          <li><a href="/ueber-uns.html">Über uns &amp; Methodik</a></li>
+          <li><a href="/kontakt.html">Kontakt</a></li>
+          <li><a href="/datenschutz.html">Datenschutz</a></li>
+          <li><a href="/impressum.html">Impressum &amp; Hinweise</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2027 HausRechner Hub. Unabhängige Online-Rechner für Haushalt, Energie &amp; Bau.</span>
+      <span>Alle Berechnungen laufen lokal in Ihrem Browser.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/hausrechner-v1.js" defer></script>
+</body>
+</html>
