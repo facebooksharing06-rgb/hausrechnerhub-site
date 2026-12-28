@@ -1,38 +1,44 @@
 # HausRechner Hub
-> 16 kostenlose deutsche Haus-, Strom-, Heizungs- und Baurechner sowie 16 Praxis-Ratgeber (Stand 2027).
+> Official AI-readable index for https://hausrechnerhub.de/ (Updated 2027).
 
-## Rechner
-- [Stromkosten-Rechner (Watt zu Euro)](https://hausrechnerhub.de/tools/stromkosten-rechner.html): Berechnen Sie den genauen Stromverbrauch pro Tag, Monat und Jahr bei 38 ct/kWh.
-- [Balkonkraftwerk 800W Rechner](https://hausrechnerhub.de/tools/balkonkraftwerk-rechner.html): Berechnen Sie Jahresertrag, Eigenverbrauch und Amortisation Ihres Balkonkraftwerks.
-- [Wallbox Ladezeit & Ladekosten Rechner](https://hausrechnerhub.de/tools/wallbox-ladezeit-rechner.html): Berechnen Sie Ladezeit und Stromkosten für Ihr E-Auto an 11 kW oder 22 kW.
-- [PV & Stromspeicher-Größe Rechner](https://hausrechnerhub.de/tools/photovoltaik-speicher-rechner.html): Finden Sie die passende PV-Leistung und wirtschaftliche Speichergröße für Ihr Haus.
-- [Wärmepumpe Stromkosten & JAZ Rechner](https://hausrechnerhub.de/tools/waermepumpe-stromkosten-rechner.html): Berechnen Sie den jährlichen Stromverbrauch und die Heizkosten Ihrer Wärmepumpe.
-- [Gas vs. Wärmepumpe Vergleichsrechner](https://hausrechnerhub.de/tools/heizkosten-gas-vs-waermepumpe.html): Vergleichen Sie jährliche Heizkosten zwischen Gasheizung (11,6 ct) und Wärmepumpe.
-- [Heizkörper-Leistung Rechner (Watt/m²)](https://hausrechnerhub.de/tools/heizkoerper-leistung-rechner.html): Ermitteln Sie die benötigte Heizleistung pro Raum nach Baujahr und Dämmung.
-- [Durchlauferhitzer & Duschkosten Rechner](https://hausrechnerhub.de/tools/warmwasser-durchlauferhitzer-rechner.html): Berechnen Sie die genauen Stromkosten pro Dusche und pro Jahr.
-- [Wandfarbe Verbrauch-Rechner (Liter & Eimer)](https://hausrechnerhub.de/tools/wandfarbe-verbrauch-rechner.html): Berechnen Sie exakt, wie viele Liter Wandfarbe und 10-L-Eimer Sie brauchen.
-- [Laminat, Parkett & Vinyl Rechner](https://hausrechnerhub.de/tools/laminat-parkett-rechner.html): Ermitteln Sie Pakete, Verschnitt-Reserve und Gesamtkosten für Ihren Bodenbelag.
-- [Fliesen-Bedarf & Kleber Rechner](https://hausrechnerhub.de/tools/fliesen-bedarf-rechner.html): Berechnen Sie Fliesenpakete, Verschnitt und benötigte 25-kg-Säcke Fliesenkleber.
-- [Beton & Estrich Mengenrechner](https://hausrechnerhub.de/tools/estrich-beton-rechner.html): Berechnen Sie Kubikmeter (m³), Gewicht und 40-kg-Säcke für Estrich und Beton.
-- [Wohnflächen-Rechner (nach WoFlV)](https://hausrechnerhub.de/tools/wohnflaeche-rechner.html): Berechnen Sie korrekte Wohnfläche inkl. Dachschrägen (50%) und Balkon (25%).
-- [Nebenkosten-Rechner (pro m²)](https://hausrechnerhub.de/tools/nebenkosten-rechner.html): Schätzen Sie monatliche und jährliche Betriebskosten nach Wohnungsgröße.
-- [Mietrendite-Rechner (Brutto & Netto)](https://hausrechnerhub.de/tools/mietrendite-rechner.html): Berechnen Sie Brutto- und Netto-Mietrendite sowie den Kaufpreisfaktor.
-- [Baufinanzierung & Tilgungsrechner](https://hausrechnerhub.de/tools/hauskredit-tilgungsrechner.html): Berechnen Sie Monatsrate, Zinskosten und Restschuld nach Zinsbindung.
+## Core Pages
+- [16 Haus, Strom & Sanierung Ratgeber 2027 | HausRechner](https://hausrechnerhub.de/guides/index.html): Praxis-Ratgeber zu Stromkosten, Balkonkraftwerk, Wärmepumpe, Wandfarbe, Fliesen, Wohnfläche und Baufinanzierung.
+- [HausRechner Hub | Strom, Heizung & Haus Rechner (2027)](https://hausrechnerhub.de/): Kostenlose Online-Rechner für Stromkosten, 800W Balkonkraftwerk, Wärmepumpe, Wandfarbe, Laminat, Fliesen, Wohnfläche nach WoFlV und Hauskredit.
+- [16 Kostenlose Haus & Energie Rechner 2027 | HausRechner](https://hausrechnerhub.de/tools/index.html): Übersicht aller 16 kostenlosen Rechner für Strom, Balkonkraftwerk, Wärmepumpe, Renovierung und Immobilie.
+- [Ueber HausRechner Hub | Datenbasis & Methodik (2027)](https://hausrechnerhub.de/ueber-uns.html): Über HausRechner Hub & Methodik - HausRechner Hub.
 
-## Ratgeber
-- [Stromkosten berechnen 2027: Watt in Euro pro Tag, Monat und Jahr](https://hausrechnerhub.de/guides/stromkosten-berechnen-watt-in-euro-2027.html): Stromfresser im Haushalt entlarven mit aktuellen Destatis-Strompreisen (~38 ct/kWh).
-- [Balkonkraftwerk 800W Rechner & Ratgeber 2027: Ertrag & Amortisation](https://hausrechnerhub.de/guides/balkonkraftwerk-800w-ertrag-amortisation-2027.html): Wie schnell sich ein 800-Watt-Steckersolargerät mit und ohne Speicher wirklich rechnet.
-- [Wallbox Ladezeit & E-Auto Ladekosten Ratgeber 2027 (11 kW vs. 22 kW)](https://hausrechnerhub.de/guides/wallbox-ladezeit-und-e-auto-stromkosten-2027.html): Realistische Ladezeiten inkl. 10% Ladeverlust und Kosten pro 100 km zu Hause.
-- [Photovoltaik & Stromspeicher Größe berechnen (2027 Praxis-Guide)](https://hausrechnerhub.de/guides/photovoltaik-und-stromspeicher-groesse-2027.html): Faustformel 1 bis 1,5 kWh Speicher pro 1.000 kWh Verbrauch statt teurer Überdimensionierung.
-- [Wärmepumpe Stromkosten & JAZ berechnen (2027 Realitäts-Check)](https://hausrechnerhub.de/guides/waermepumpe-stromkosten-und-jaz-ratgeber-2027.html): Was eine Luft-Wasser-Wärmepumpe bei 30 ct WP-Tarif und JAZ 3,5 bis 4,2 wirklich kostet.
-- [Gasheizung vs. Wärmepumpe 2027: Ehrlicher Heizkosten-Vergleich](https://hausrechnerhub.de/guides/gasheizung-vs-waermepumpe-kosten-2027.html): Ab welcher JAZ und welchem Strompreis die Wärmepumpe günstiger heizt als Erdgas.
-- [Heizkörper berechnen 2027: Watt pro m² für Altbau, Sanierung & Neubau](https://hausrechnerhub.de/guides/heizkoerper-leistung-watt-pro-qm-2027.html): Richtwerte für Wohnzimmer, Bad und Schlafzimmer inkl. Typ-22 vs. Typ-33 Tipps.
-- [Durchlauferhitzer Stromkosten 2027: Was kostet 1x Duschen wirklich?](https://hausrechnerhub.de/guides/durchlauferhitzer-stromkosten-duschen-2027.html): Wie ein Sparduschkopf Ihre jährlichen Warmwasser-Stromkosten sofort um bis zu 40% senkt.
-- [Wandfarbe berechnen 2027: Liter pro m², Deckkraft & Eimer-Planung](https://hausrechnerhub.de/guides/wandfarbe-berechnen-liter-pro-qm-2027.html): Wie viele Eimer Sie für Wohnzimmer oder ganze Wohnungen wirklich kaufen müssen.
-- [Laminat, Parkett & Klick-Vinyl berechnen 2027: Pakete & Verschnitt](https://hausrechnerhub.de/guides/laminat-parkett-vinyl-bedarf-verschnitt-2027.html): Exakte Paketmengen für gerade, diagonale und verwinkelte Räume ohne Nachbestell-Stress.
-- [Fliesen berechnen 2027: Pakete, Verschnitt & Fliesenkleber-Menge](https://hausrechnerhub.de/guides/fliesen-berechnen-pakete-verschnitt-kleber-2027.html): Wie viele Fliesenpakete und Säcke Flexkleber Sie für Bad, Küche und Terrasse brauchen.
-- [Beton & Estrich berechnen 2027: Kubikmeter, Gewicht & 40-kg-Säcke](https://hausrechnerhub.de/guides/beton-und-estrich-menge-berechnen-2027.html): Faustformel 20 kg pro m² je cm Schichtdicke für Fundamente, Garten und Bodenausgleich.
-- [Wohnfläche berechnen 2027 nach WoFlV: Dachschrägen, Balkon & Regeln](https://hausrechnerhub.de/guides/wohnflaeche-berechnen-woflv-dachschraege-2027.html): Prüfen Sie Mietvertrag, Nebenkosten und Grundsteuer mit der offiziellen WoFlV-Formel.
-- [Nebenkosten pro m² 2027: Realistische Betriebskosten in Deutschland](https://hausrechnerhub.de/guides/nebenkosten-pro-qm-deutschland-2027.html): Prüfen Sie, ob Ihre Nebenkosten-Vorauszahlung realistisch ist oder eine Nachzahlung droht.
-- [Mietrendite berechnen 2027: Brutto vs. Netto, Kaufnebenkosten & Faktor](https://hausrechnerhub.de/guides/mietrendite-berechnen-brutto-vs-netto-2027.html): So prüfen Kapitalanleger eine Wohnung in 60 Sekunden ohne Makler-Schönrechnerei.
-- [Baufinanzierung & Tilgungsrechner 2027: Monatsrate & Restschuld verstehen](https://hausrechnerhub.de/guides/baufinanzierung-tilgungsrechner-rate-2027.html): Wie Anfangstilgung (2% vs. 3%) und Zinsbindung Ihre Restschuld nach 10 Jahren verändern.
+## Interactive Calculators (16)
+- [Balkonkraftwerk 800W Rechner (2027 Gratis) | HausRechner](https://hausrechnerhub.de/tools/balkonkraftwerk-rechner.html): Berechnen Sie Jahresertrag, Eigenverbrauch und Amortisation Ihres Balkonkraftwerks.
+- [Beton & Estrich Mengenrechner (2027 Gratis) | HausRechner](https://hausrechnerhub.de/tools/estrich-beton-rechner.html): Berechnen Sie Kubikmeter (m³), Gewicht und 40-kg-Säcke für Estrich und Beton.
+- [Fliesen-Bedarf & Kleber Rechner (2027) | Kostenlos](https://hausrechnerhub.de/tools/fliesen-bedarf-rechner.html): Berechnen Sie Fliesenpakete, Verschnitt und benötigte 25-kg-Säcke Fliesenkleber.
+- [Baufinanzierung & Tilgungsrechner (2027) | Kostenlos](https://hausrechnerhub.de/tools/hauskredit-tilgungsrechner.html): Berechnen Sie Monatsrate, Zinskosten und Restschuld nach Zinsbindung.
+- [Heizkörper-Leistung Rechner (Watt/m²) (2027) | Kostenlos](https://hausrechnerhub.de/tools/heizkoerper-leistung-rechner.html): Ermitteln Sie die benötigte Heizleistung pro Raum nach Baujahr und Dämmung.
+- [Gas vs. Wärmepumpe Vergleichsrechner (2027) | Kostenlos](https://hausrechnerhub.de/tools/heizkosten-gas-vs-waermepumpe.html): Vergleichen Sie jährliche Heizkosten zwischen Gasheizung (11,6 ct) und Wärmepumpe.
+- [Laminat, Parkett & Vinyl Rechner (2027) | Kostenlos](https://hausrechnerhub.de/tools/laminat-parkett-rechner.html): Ermitteln Sie Pakete, Verschnitt-Reserve und Gesamtkosten für Ihren Bodenbelag.
+- [Mietrendite-Rechner (Brutto & Netto) (2027) | Kostenlos](https://hausrechnerhub.de/tools/mietrendite-rechner.html): Berechnen Sie Brutto- und Netto-Mietrendite sowie den Kaufpreisfaktor.
+- [Nebenkosten-Rechner (pro m²) (2027 Gratis) | HausRechner](https://hausrechnerhub.de/tools/nebenkosten-rechner.html): Schätzen Sie monatliche und jährliche Betriebskosten nach Wohnungsgröße.
+- [PV & Stromspeicher-Größe Rechner (2027) | Kostenlos](https://hausrechnerhub.de/tools/photovoltaik-speicher-rechner.html): Finden Sie die passende PV-Leistung und wirtschaftliche Speichergröße für Ihr Haus.
+- [Stromkosten-Rechner (Watt zu Euro) (2027) | Kostenlos](https://hausrechnerhub.de/tools/stromkosten-rechner.html): Berechnen Sie den genauen Stromverbrauch pro Tag, Monat und Jahr bei 38 ct/kWh.
+- [Wärmepumpe Stromkosten & JAZ Rechner (2027) | Kostenlos](https://hausrechnerhub.de/tools/waermepumpe-stromkosten-rechner.html): Berechnen Sie den jährlichen Stromverbrauch und die Heizkosten Ihrer Wärmepumpe.
+- [Wallbox Ladezeit & Ladekosten Rechner (2027) | Kostenlos](https://hausrechnerhub.de/tools/wallbox-ladezeit-rechner.html): Berechnen Sie Ladezeit und Stromkosten für Ihr E-Auto an 11 kW oder 22 kW.
+- [Wandfarbe Verbrauch-Rechner (Liter & Eimer) | Kostenlos 2027](https://hausrechnerhub.de/tools/wandfarbe-verbrauch-rechner.html): Berechnen Sie exakt, wie viele Liter Wandfarbe und 10-L-Eimer Sie brauchen.
+- [Durchlauferhitzer & Duschkosten Rechner (2027) | Kostenlos](https://hausrechnerhub.de/tools/warmwasser-durchlauferhitzer-rechner.html): Berechnen Sie die genauen Stromkosten pro Dusche und pro Jahr.
+- [Wohnflächen-Rechner (nach WoFlV) (2027) | Kostenlos](https://hausrechnerhub.de/tools/wohnflaeche-rechner.html): Berechnen Sie korrekte Wohnfläche inkl.
+
+## 2027 Reference Guides (16)
+- [Balkonkraftwerk 800W Rechner & Ratgeber (2027 Ratgeber)](https://hausrechnerhub.de/guides/balkonkraftwerk-800w-ertrag-amortisation-2027.html): Wie schnell sich ein 800-Watt-Steckersolargerät mit und ohne Speicher wirklich rechnet.
+- [Baufinanzierung & Tilgungsrechner 2027 | HausRechner](https://hausrechnerhub.de/guides/baufinanzierung-tilgungsrechner-rate-2027.html): Wie Anfangstilgung (2% vs.
+- [Beton & Estrich berechnen (2027 Guide) | HausRechner](https://hausrechnerhub.de/guides/beton-und-estrich-menge-berechnen-2027.html): Faustformel 20 kg pro m² je cm Schichtdicke für Fundamente, Garten und Bodenausgleich.
+- [Durchlauferhitzer Stromkosten (2027 Guide) | HausRechner](https://hausrechnerhub.de/guides/durchlauferhitzer-stromkosten-duschen-2027.html): Wie ein Sparduschkopf Ihre jährlichen Warmwasser-Stromkosten sofort um bis zu 40% senkt.
+- [Fliesen berechnen: Pakete, Verschnitt & (2027 Guide)](https://hausrechnerhub.de/guides/fliesen-berechnen-pakete-verschnitt-kleber-2027.html): Wie viele Fliesenpakete und Säcke Flexkleber Sie für Bad, Küche und Terrasse brauchen.
+- [Gasheizung vs. Wärmepumpe (2027 Guide) | HausRechner](https://hausrechnerhub.de/guides/gasheizung-vs-waermepumpe-kosten-2027.html): Ab welcher JAZ und welchem Strompreis die Wärmepumpe günstiger heizt als Erdgas.
+- [Heizkörper berechnen: Watt pro m² für Altbau, (2027 Guide)](https://hausrechnerhub.de/guides/heizkoerper-leistung-watt-pro-qm-2027.html): Richtwerte für Wohnzimmer, Bad und Schlafzimmer inkl.
+- [Laminat, Parkett & Klick-Vinyl berechnen (2027 Ratgeber)](https://hausrechnerhub.de/guides/laminat-parkett-vinyl-bedarf-verschnitt-2027.html): Exakte Paketmengen für gerade, diagonale und verwinkelte Räume ohne Nachbestell-Stress.
+- [Mietrendite berechnen: Brutto vs. Netto, (2027 Guide)](https://hausrechnerhub.de/guides/mietrendite-berechnen-brutto-vs-netto-2027.html): So prüfen Kapitalanleger eine Wohnung in 60 Sekunden ohne Makler-Schönrechnerei.
+- [Nebenkosten pro m²: Realistische Betriebskosten (2027 Guide)](https://hausrechnerhub.de/guides/nebenkosten-pro-qm-deutschland-2027.html): Prüfen Sie, ob Ihre Nebenkosten-Vorauszahlung realistisch ist oder eine Nachzahlung droht.
+- [Photovoltaik & Stromspeicher Größe berechnen ( (2027 Guide)](https://hausrechnerhub.de/guides/photovoltaik-und-stromspeicher-groesse-2027.html): Faustformel 1 bis 1,5 kWh Speicher pro 1.
+- [Stromkosten berechnen: Watt in Euro pro Tag, (2027 Guide)](https://hausrechnerhub.de/guides/stromkosten-berechnen-watt-in-euro-2027.html): Stromfresser im Haushalt entlarven mit aktuellen Destatis-Strompreisen (~38 ct/kWh).
+- [Wärmepumpe Stromkosten & JAZ berechnen ( (2027 Guide)](https://hausrechnerhub.de/guides/waermepumpe-stromkosten-und-jaz-ratgeber-2027.html): Was eine Luft-Wasser-Wärmepumpe bei 30 ct WP-Tarif und JAZ 3,5 bis 4,2 wirklich kostet.
+- [Wallbox Ladezeit & E-Auto Ladekosten Ratgeber (2027 Guide)](https://hausrechnerhub.de/guides/wallbox-ladezeit-und-e-auto-stromkosten-2027.html): Realistische Ladezeiten inkl.
+- [Wandfarbe berechnen: Liter pro m², Deckkraft & (2027 Guide)](https://hausrechnerhub.de/guides/wandfarbe-berechnen-liter-pro-qm-2027.html): Wie viele Eimer Sie für Wohnzimmer oder ganze Wohnungen wirklich kaufen müssen.
+- [Wohnfläche berechnen nach WoFlV 2027 | HausRechner](https://hausrechnerhub.de/guides/wohnflaeche-berechnen-woflv-dachschraege-2027.html): Prüfen Sie Mietvertrag, Nebenkosten und Grundsteuer mit der offiziellen WoFlV-Formel.
